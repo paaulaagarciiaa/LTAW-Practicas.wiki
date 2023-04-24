@@ -3,6 +3,11 @@
 
 # INDICE DE CONTENIDO
 # CV
+* NOMBRE: Paula Garcia Rodriguez
+* EMAIL: p.garciar.2019@alumnos.urjc.es
+* SOBRE MÍ:
+> Trabajadora y con ganas de aprender
+> Me gusta trabajar en equipo
 # DESCRIPCIÓN TÉCNICA
 # ENLACES
 # LICENCIA
