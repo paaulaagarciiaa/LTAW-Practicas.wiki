@@ -8,10 +8,21 @@
 * [LICENCIA](https://github.com/paaulaagarciiaa/LTAW-Practicas/wiki#licencia)
 # CV
 * NOMBRE: Paula Garcia Rodriguez
-* EMAIL: p.garciar.2019@alumnos.urjc.es
+* CONTACTO
+  * p.garciar.2019@alumnos.urjc.es
+  * +34 644789925
+  * [GitHub](https://github.com/paaulaagarciiaa)
 * SOBRE MÍ:
   * Trabajadora y con ganas de aprender
   * Me gusta trabajar en equipo
+* FOMACIÓN Y EDUCACIÓN
+  * Bachillerato centífico IES LAS AMERICAS (2017-2019)
+  * GISAM Univeridad Rey Juan Carlos (2019-actualidad)
+* IDIOMAS
+  * Español - Nativo
+  * Inglés - B2
+  * Francés - B2
+  
 # Descripción técnica
 |      PROCESADOR      |  RAM  | SISTEMA OPERATIVO|
 |       :---           | :---: |       ---:       |
