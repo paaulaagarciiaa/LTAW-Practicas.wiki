@@ -27,7 +27,7 @@ El front-end consiste en un recuadro por el cual van a aparecer los mensajes que
 # FUNCIONAMIENTO
 Para el funcionamiento hay que seguir una serie de pasos:
 1. Instalar nodejs en el ordenador --> [INSTALAR](https://nodejs.org/en).
-2. Descargar la carpeta P3 de mi repositorio --> [P1](https://github.com/paaulaagarciiaa/LTAW-Practicas/tree/main/P3).
+2. Descargar la carpeta P3 de mi repositorio --> [P3](https://github.com/paaulaagarciiaa/LTAW-Practicas/tree/main/P3).
 3. Abrir un terminal en la carpeta descargada y escribir los siguientes comandos:
    * npm install
    * npm i colors
