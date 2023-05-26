@@ -11,7 +11,7 @@ El servidor web se ha implementado utilizando node.js, este se encuentra en el s
 * Implementación de los módulos: url, http y fs.
 * Puerto 9000 donde escucha el servidor.
 * Página html de error por si se solicita un recurso no disponible (error.html).
-* Activamos el servidor con .listen(PUERTO).
+* Activamos el servidor con .listen(puerto).
 ## Front-end
 El front-end consiste en una tienda de juguetes, con 4 tipos de productos, que estos son _Monopoly_, _Nenuco_, _Lego_ y _Playmobil_, si pinchamos en alguno de esos 4 productos, nos aparecerá otra página con 4 productos distintos correspondientes al tema al cual hemos pinchado, si volvemos a pinchar, nos aparecerá información de ese producto y su precio correspondiente. Cada página consta de un html y un css para definir el estilo, siendo el de la página principal tienda.html y tienda.css. En la página principal también podemos encontrar alguna información de la tienda como su página de instragram, de Facebook o la localización de las distintas tiendas. En cada página podemos volver a la página anterior o a la página de inicio presionando el botón situado en la esquina superior izquierda.
 # FUNCIONAMIENTO
