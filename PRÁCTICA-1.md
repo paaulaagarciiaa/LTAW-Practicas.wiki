@@ -26,9 +26,9 @@ Para el funcionamiento hay que seguir una serie de pasos:
 5. ¡Ahora solo queda disfrutar!
 
 Podemos ver una animación de todo el proceso de funcionamiento:
-![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P1/wiki/P1.mp4)
+![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P1/wiki/P1.gif)
 
 # MEJORAS
-He añadido mejoras en el front-end como 
+He añadido mejoras en el front-end como poner un css distinto en cada html y poder retroceder a la página anterior sin necesidad de ir a la página principal.
 # LICENCIA
 ![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P0/wiki/licencia.png)
