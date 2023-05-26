@@ -26,6 +26,8 @@ Para el funcionamiento hay que seguir una serie de pasos:
 5. ¡Ahora solo queda disfrutar!
 
 Podemos ver una animación de todo el proceso de funcionamiento.
+![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P1/wiki/P1.mp4)
 # MEJORAS
+He añadido mejoras en el front-end como 
 # LICENCIA
 ![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P0/wiki/licencia.png)
