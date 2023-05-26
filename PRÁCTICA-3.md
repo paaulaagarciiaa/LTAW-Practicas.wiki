@@ -20,8 +20,10 @@ El servidor responde a los siguientes comandos, los cuales solo verá el cliente
 Los mensajes sin / se envían al resto de los usuarios conectados al chat.
 
 ### Cliente
-
+En la parte del cliente declaramos la función de audio con un tono para que cuando se envíe un mensaje suene.
+También declaramos la constante username, que corresponderá al nombre de usuario y la constante msg_entry, que corresponde con los mensajes, esta sirve para cuando escribimos el mensaje en el recuadro, al pulsar enter o el botón de _Enviar_, se envía el mensaje mostrándose por pantalla y se elimina del recuadro, para que se pueda seguir escribiendo.
 ## Front-end
+El front-end consiste en un recuadro por el cual van a aparecer los mensajes que los clientes escriban.
 # FUNCIONAMIENTO
 Para el funcionamiento hay que seguir una serie de pasos:
 1. Instalar nodejs en el ordenador --> [INSTALAR](https://nodejs.org/en).
@@ -32,14 +34,12 @@ Para el funcionamiento hay que seguir una serie de pasos:
    * npm i express
    * npm i http
    * npm i socket.io
-4. 
-4. Cuando aparezca en la consola del terminal:
-   * _Escuchando en puerto 9000_
-
-   * _localhost: 9000_
+4. Escribimos en el terminal: _**chat-server.js**_
+5. Cuando aparezca en la consola del terminal:
+   * _Escuchando en puerto 9000_.
 
    Nos vamos a un navegador y escribimos _**localhost: 9000**_.
-5. ¡Ahora solo queda disfrutar!
+6. ¡Ahora solo queda disfrutar!
 
 Podemos ver una animación de todo el proceso de funcionamiento:
 
