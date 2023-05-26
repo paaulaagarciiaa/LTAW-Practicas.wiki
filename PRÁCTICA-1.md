@@ -17,15 +17,18 @@ El front-end consiste en una tienda de juguetes, con 4 tipos de productos, que e
 # FUNCIONAMIENTO
 Para el funcionamiento hay que seguir una serie de pasos:
 1. Instalar nodejs en el ordenador --> [INSTALAR](https://nodejs.org/en).
-2. Descargar toda la carpeta P1.
-3. Abrir un terminal en la correspondiente carpeta descargada, y escribir: _node tienda.js_
+2. Descargar la carpeta P1 de mi repositorio --> [P1](https://github.com/paaulaagarciiaa/LTAW-Practicas/tree/main/P1).
+3. Abrir un terminal en la carpeta descargada y escribir: _node tienda.js_
 4. Cuando aparezca en la consola del terminal:
-   _Escuchando en puerto 9000_
-   _localhost: 9000_
-   Nos vamos a un navegador y escribimos _localhost: 9000_.
+   * _Escuchando en puerto 9000_
+
+   * _localhost: 9000_
+
+   Nos vamos a un navegador y escribimos _**localhost: 9000**_.
 5. ¡Ahora solo queda disfrutar!
 
 Podemos ver una animación de todo el proceso de funcionamiento:
+
 ![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P1/wiki/P1.gif)
 
 # MEJORAS
