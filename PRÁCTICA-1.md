@@ -24,6 +24,7 @@ Para el funcionamiento hay que seguir una serie de pasos:
    _localhost: 9000_
    Nos vamos a un navegador y escribimos _localhost: 9000_
 5. ¡Ahora solo queda disfrutar!
+
 Podemos ver una animación de todo el proceso de funcionamiento.
 # MEJORAS
 # LICENCIA
