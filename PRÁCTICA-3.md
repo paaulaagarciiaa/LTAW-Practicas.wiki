@@ -5,7 +5,7 @@
 * [Funcionamiento](https://github.com/paaulaagarciiaa/LTAW-Practicas/wiki/PRÁCTICA-3#funcionamiento)
 * [Mejoras](https://github.com/paaulaagarciiaa/LTAW-Practicas/wiki/PRÁCTICA-3#mejoras)
 # MANUAL DE USUARIO
-El objetivo de la práctica consiste en hacer una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en node.js, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un mensaje de bienvenida, que sólo él verá, y aunciará al resto de participantes que se ha conectado alguien nuevo. Para ello hemos implementado un servidor (chat-server.js), un cliente (chat-client.js) y la página principal donde se visualiza el chat (chat.html), con su correspondiente css (chat.css).
+El objetivo de la práctica consiste en hacer una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en node.js, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un mensaje de bienvenida, que sólo él verá, y anunciará al resto de participantes que se ha conectado alguien nuevo. Para ello hemos implementado un servidor (chat-server.js), un cliente (chat-client.js) y la página principal donde se visualiza el chat (chat.html), con su correspondiente css (chat.css).
 ## Back-end
 ### Servidor
 Para el intercambio de datos entre los clientes y el servidor se utilizará la biblioteca socket.io, para ello importamos las dependencias socket.io, http, express y colors y declaramos el puerto por donde el servidor escuchará, que en este caso en el puerto 9000.
