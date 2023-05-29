@@ -1,3 +1,5 @@
+![](https://github.com/paaulaagarciiaa/LTAW-Practicas/blob/main/P2/wiki/wiki.jpg)
+
 # ÍNDICE
 * [Manual de usuario](https://github.com/paaulaagarciiaa/LTAW-Practicas/wiki/PRÁCTICA-2#manual-de-usuario)
 * [Funcionamiento](https://github.com/paaulaagarciiaa/LTAW-Practicas/wiki/PRÁCTICA-2#funcionamiento)
